@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veronika</title>
+  <meta name="description" content="Veronika — creative & visual thinking. Portfolio and contacts." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="page">
+
+    <!-- TOP -->
+    <header class="top">
+      <div class="brand">Veronika</div>
+
+      <nav class="nav">
+        <a href="#about">About / О себе</a>
+        <a href="#work">Work / Делаю</a>
+        <a href="#contacts">Contacts / Контакты</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__content">
+        <h1 class="hero__title">Veronika</h1>
+        <p class="hero__subtitle">Creative / Творчество • Detail / Детали</p>
+
+        <div class="hero__actions">
+          <a class="btn" href="#contacts">Contact</a>
+          <a class="btn btn--ghost" href="#work">View</a>
+        </div>
+      </div>
+
+      <div class="hero__card hero__photo">
+  <img src="assets/images/photo.jpg" alt="Veronika" />
+</div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="block" id="about">
+      <h2 class="block__title">About / О себе</h2>
+      <p class="block__text">
+        Creative and detail-oriented. Focused on visual thinking, aesthetics, and quality execution.
+        Constantly learning and improving skills.
+      </p>
+    </section>
+
+    <!-- WORK -->
+    <section class="block" id="work">
+      <h2 class="block__title">Work / Делаю</h2>
+
+      <div class="grid">
+        <article class="card">
+          <h3 class="card__title">Visual concepts / Визуальные идеи</h3>
+          <p class="card__text">
+            Composition, visual taste, clean execution /
+            композиция, вкус, аккуратность.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Creative skills / Навыки</h3>
+          <p class="card__text">
+            Drawing, handmade, aesthetics /
+            рисунок, рукоделие, эстетика.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3 class="card__title">Communication / Коммуникация</h3>
+          <p class="card__text">
+            Client interaction, responsibility /
+            общение, ответственность.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="block" id="contacts">
+      <h2 class="block__title">Contacts / Контакты</h2>
+
+      <div class="contacts">
+        <!-- замени USERNAME на свой -->
+        <a class="contact" href="https://t.me/hyiase" target="_blank">Telegram</a>
+        <a class="contact" href="https://wa.me/77759216610" target="_blank">WhatsApp</a>
+        <a class="contact" href="mailto:evgenievnavveronica@gmail.com">Email</a>
+      </div>
+
+      <div class="footer">
+        <span>© <span id="y"></span> Veronika</span>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
